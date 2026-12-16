@@ -1,0 +1,2 @@
+a068d35b0af03f640cc2fe730a4a8f9fd2e6712bab33d04b52d98d55ebcc7935  LinkLens-Chrome.zip
+f22120caea37265ffac692f256d067ca25eca66aeab9711547429defd987ae42  LinkLens-Portable.zip

@@ -1,0 +1,8 @@
+# LinkLens interface contract
+
+A reader about to follow a link needs the real domain first and an explanation of the differences. Based on the requested right-click and Alt workflows, the compact Chrome popup goes straight to the result for a context-menu request. The toolbar opens on paste, with a second view for local QR screenshots. An independent HTML build uses the same inspector. All choices stay reversible. No action visits the address.
+
+- Target a 404 × 580 popup, 375 × 812 narrow window, 768 × 900 tablet and 1440 × 900 desktop. The extension stays compact. The file build centers a single inspector on a lightly ruled work surface.
+- A bright orange chain mark and drawn inspection lens on graph paper identify the tool. High contrast ink, quiet warm whites, precise typography, a dark primary action and a mono address let a long hostname dominate over status decoration.
+- The result shows a textual status, registrable domain or full host, link evidence, actionable findings and inert nested addresses. Never use a trust score. Labels, focus rings, keyboard order, visible control names, word wrapping and reduced motion are release checks.
+- Empty input gives a sample link and labeled fields. Invalid input keeps editing available. A QR scan shows progress, with recovery from unreadable or non-link images. Limit copy failures to a manual-selection hint. No background permission prompt. If no visible label is available the popup still inspects the target. A disabled check is disclosed, and settings are reversible. A copied address gets explicit feedback. The hover preview is a short-lived cue, with the popup for the full check.

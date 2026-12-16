@@ -1,0 +1,42 @@
+{
+  "name": "linklens",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Offline link and QR inspector for Chrome",
+  "scripts": {
+    "build": "node build.mjs",
+    "package": "npm run build && node scripts/package.mjs",
+    "test": "tsx --test tests/inspect.test.ts",
+    "typecheck": "tsc --noEmit",
+    "e2e": "node tests/browser.mjs",
+    "verify": "npm run typecheck && npm test && npm run build && npm run e2e"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "jsqr": "1.4.0",
+    "lucide-react": "1.93.0",
+    "punycode": "2.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tldts": "7.6.9"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "@types/chrome": "0.3.10",
+    "@types/node": "26.6.12",
+    "@types/punycode": "2.1.4",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "playwright": "1.66.0",
+    "pngjs": "7.0.0",
+    "prettier": "3.10.3",
+    "qrcode": "1.5.4",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2"
+  }
+}
